@@ -1,0 +1,13 @@
+[package]
+name = "raydium_launchlab"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+solana-sdk = "2.2"
+solana-client = "2.2"
+spl-token = "7"
+spl-associated-token-account = "6"
+borsh = "0.10"
+bs58 = "0.5"
+dotenv = "0.15"
